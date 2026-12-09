@@ -1,6 +1,6 @@
 ---
 name: app-builder
-description: Rules for an AI agent when building an app from scratch for a non-coder : ask first, plan and wait for approval, build in small stages, test, then hand over.
+description: "Rules for an AI agent when building an app from scratch for a non-coder : ask first, plan and wait for approval, build in small stages, test, then hand over."
 ---
 
 # App Builder
